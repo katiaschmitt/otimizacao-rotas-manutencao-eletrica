@@ -1,0 +1,92 @@
+n =  5 | instancia  1/30 (semente 5001)
+n =  5 | instancia  2/30 (semente 5002)
+n =  5 | instancia  3/30 (semente 5003)
+n =  5 | instancia  4/30 (semente 5004)
+n =  5 | instancia  5/30 (semente 5005)
+n =  5 | instancia  6/30 (semente 5006)
+n =  5 | instancia  7/30 (semente 5007)
+n =  5 | instancia  8/30 (semente 5008)
+n =  5 | instancia  9/30 (semente 5009)
+n =  5 | instancia 10/30 (semente 5010)
+n =  5 | instancia 11/30 (semente 5011)
+n =  5 | instancia 12/30 (semente 5012)
+n =  5 | instancia 13/30 (semente 5013)
+n =  5 | instancia 14/30 (semente 5014)
+n =  5 | instancia 15/30 (semente 5015)
+n =  5 | instancia 16/30 (semente 5016)
+n =  5 | instancia 17/30 (semente 5017)
+n =  5 | instancia 18/30 (semente 5018)
+n =  5 | instancia 19/30 (semente 5019)
+n =  5 | instancia 20/30 (semente 5020)
+n =  5 | instancia 21/30 (semente 5021)
+n =  5 | instancia 22/30 (semente 5022)
+n =  5 | instancia 23/30 (semente 5023)
+n =  5 | instancia 24/30 (semente 5024)
+n =  5 | instancia 25/30 (semente 5025)
+n =  5 | instancia 26/30 (semente 5026)
+n =  5 | instancia 27/30 (semente 5027)
+n =  5 | instancia 28/30 (semente 5028)
+n =  5 | instancia 29/30 (semente 5029)
+n =  5 | instancia 30/30 (semente 5030)
+n =  8 | instancia  1/30 (semente 8001)
+n =  8 | instancia  2/30 (semente 8002)
+n =  8 | instancia  3/30 (semente 8003)
+n =  8 | instancia  4/30 (semente 8004)
+n =  8 | instancia  5/30 (semente 8005)
+n =  8 | instancia  6/30 (semente 8006)
+n =  8 | instancia  7/30 (semente 8007)
+n =  8 | instancia  8/30 (semente 8008)
+n =  8 | instancia  9/30 (semente 8009)
+n =  8 | instancia 10/30 (semente 8010)
+n =  8 | instancia 11/30 (semente 8011)
+n =  8 | instancia 12/30 (semente 8012)
+n =  8 | instancia 13/30 (semente 8013)
+n =  8 | instancia 14/30 (semente 8014)
+n =  8 | instancia 15/30 (semente 8015)
+n =  8 | instancia 16/30 (semente 8016)
+n =  8 | instancia 17/30 (semente 8017)
+n =  8 | instancia 18/30 (semente 8018)
+n =  8 | instancia 19/30 (semente 8019)
+n =  8 | instancia 20/30 (semente 8020)
+n =  8 | instancia 21/30 (semente 8021)
+n =  8 | instancia 22/30 (semente 8022)
+n =  8 | instancia 23/30 (semente 8023)
+n =  8 | instancia 24/30 (semente 8024)
+n =  8 | instancia 25/30 (semente 8025)
+n =  8 | instancia 26/30 (semente 8026)
+n =  8 | instancia 27/30 (semente 8027)
+n =  8 | instancia 28/30 (semente 8028)
+n =  8 | instancia 29/30 (semente 8029)
+n =  8 | instancia 30/30 (semente 8030)
+    nFalhas          configuracao           GroupCount    mean_TMP    mean_tempoMedio    mean_tempoMaximo    mean_distanciaKm    mean_balanceamento    mean_tempoSolver
+    _______    _________________________    __________    ________    _______________    ________________    ________________    __________________    ________________
+
+       5       {'Despacho independente'}        30         95.888         97.841              181.61              114.65               227.45             0.00061572   
+       5       {'MILP'                 }        30         75.294         79.349              126.12              156.74               99.215                0.16023   
+       5       {'MILP beta = 0'        }        30         122.15         119.98               213.9               108.9                254.5               0.071406   
+       5       {'MILP w uniforme'      }        30         76.459         77.726              121.35               151.1               99.496                0.18237   
+       5       {'Nearest-first'        }        30         86.506         86.839              150.04              195.73                104.7             0.00054127   
+       5       {'Priority-first'       }        30         89.647         98.231              168.71              233.97               110.19             0.00031507   
+       8       {'Despacho independente'}        30         122.16         120.33              244.88               166.1               281.04             0.00020011   
+       8       {'MILP'                 }        30         90.844         98.208              173.53              199.66               93.092                 13.156   
+       8       {'MILP beta = 0'        }        30         159.28         160.95              321.15              153.95               349.78                0.29966   
+       8       {'MILP w uniforme'      }        30         94.192         94.717              166.54              193.24               82.981                 17.939   
+       8       {'Nearest-first'        }        30         104.44         105.96              222.76               266.3               128.86              0.0001758   
+       8       {'Priority-first'       }        30         113.59         131.66              253.01              313.12               130.42             0.00012614   
+
+    nFalhas             contra              MILPmelhor    empate    MILPpior    reducaoMediaTMP_pct    reducaoMedianaTMP_pct    pWilcoxon
+    _______    _________________________    __________    ______    ________    ___________________    _____________________    _________
+
+       5       {'Despacho independente'}        28           2         0              19.057                    19.11              NaN   
+       5       {'Nearest-first'        }        28           2         0              11.713                   12.267              NaN   
+       5       {'Priority-first'       }        30           0         0              14.807                   12.741              NaN   
+       5       {'MILP w uniforme'      }        16          14         0              1.4701                  0.24828              NaN   
+       5       {'MILP beta = 0'        }        30           0         0              35.021                   33.473              NaN   
+       8       {'Despacho independente'}        30           0         0              24.084                   25.218              NaN   
+       8       {'Nearest-first'        }        30           0         0              12.431                   11.369              NaN   
+       8       {'Priority-first'       }        30           0         0              18.797                   18.396              NaN   
+       8       {'MILP w uniforme'      }        24           6         0              3.4782                   3.1744              NaN   
+       8       {'MILP beta = 0'        }        30           0         0              40.747                    40.22              NaN   
+
+
+Resultados salvos em C:\Dissertacao\RotasManutencao\Experimentos\Resultados
